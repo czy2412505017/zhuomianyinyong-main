@@ -1,0 +1,17 @@
+*.exe
+*.asar
+*.msi
+*.dmg
+dist/
+build/
+release/
+win-unpacked/
+out/
+node_modules/
+
+# electron-builder 打包产物（安装包/可执行文件，体积巨大，禁止提交）
+usy-project-studio/
+*.blockmap
+.DS_Store
+.eslintcache
+*.log
